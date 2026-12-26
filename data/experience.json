@@ -20,6 +20,22 @@
         "side": "right"
       },
       {
+        "title": "Full-Stack Developer",
+        "company": "Michigan State University | Auto-Owners Insurance",
+        "logo": "img/Logos/autoOwners.png",
+        "startDate": "September 2026",
+        "endDate": "December 2026",
+        "location": "East Lansing, MI",
+        "description": [
+          "Architected an AI evaluation platform in partnership with Auto-Owners Insurance engineers, designing a multi-model routing system that simultaneously queries multiple LLMs and executes an automated judge pipeline to return an optimal response.",
+          "Engineered end-to-end full-stack features utilizing React for the user interface alongside Python and Flask to orchestrate API integrations, data transformations, and low-latency response delivery.",
+          "Worked on a 5-developer Agile team to coordinate sprint goals, delegate backlog tasks via Trello, and conduct regular code reviews, facilitating technical triage sessions and weekly product demonstrations for Auto-Owners."
+        ],
+        "tags": ["React", "Python", "Flask", "LLMs", "AI Evaluation", "REST APIs", "Agile", "Trello"],
+        "link": "https://www.auto-owners.com/",
+        "side": "left"
+      },
+      {
         "title": "Technical Instructor",
         "company": "Lavner Education @ George Washington University",
         "logo": "img/Logos/lavner.png",
@@ -31,7 +47,7 @@
           "Acted as the primary IT support liaison across multiple classrooms, rapidly diagnosing and resolving hardware and software issues to minimize downtime for coworkers and ensure uninterrupted technical instruction.",
           "Configured, calibrated, and maintained specialized STEM equipment, including 3D printers and robotics kits, optimizing hardware performance and ensuring reliable operational workflows."
         ],
-        "tags": ["STEM Instruction", "Technical Troubleshooting", "Operations Management", "Curriculum Delivery", "Data Integrity", "Hardware/Software Deployment"],
+        "tags": ["STEM Instruction", "Technical Troubleshooting", "Operations Management", "Curriculum Delivery", "Data Integrity", "Robotics"],
         "link": "https://www.lavnercamps.com/",
         "side": "left"
       }
@@ -55,7 +71,7 @@
         ],
         "tags": ["Ivanti", "Excel", "Tech Support", "Networking"],
         "link": "https://www.walbridge.com/",
-        "side": "left"
+        "side": "right"
       }
     ]
   },
@@ -75,7 +91,7 @@
           "Collaborated with the design team using Figma to design and iterate on new application pages, contributing to improved user experience and interface consistency.",
           "Led development of the CoralAI physical device, enabling automated tracking of food entering and leaving a pantry and synchronizing inventory data with the mobile application.",
           "Managed Apple TestFlight deployments and organized GitHub issues and milestones to support structured team development workflows.",
-          "Led the programming team and coordinated cross-functional collaboration with design and management stakeholders."
+          "Directed the programming team and coordinated cross-functional collaboration with design and management stakeholders."
         ],
         "tags": ["Flutter", "Dart", "Python", "API", "Git"],
         "link": "https://www.usefeast.com/",
@@ -89,8 +105,8 @@
         "endDate": "February 2025",
         "location": "East Lansing, MI",
         "description": [
-          "Led a team of programmers, artists, and designers to develop multiple video game prototypes.",
-          "Developed 3D games in Unity using C#."
+          "Developed multiple video game prototypes using Unity and C# to create engaging 3D games.",
+          "Planned and delegated tasks to team members, ensuring efficient project completion."
         ],
         "tags": ["Unity", "C#", "Game Design", "Team Leadership"],
         "link": "https://spartasoftstudio.itch.io/",
@@ -104,9 +120,9 @@
         "endDate": "December 2024",
         "location": "Livonia, MI",
         "description": [
-          "Supervised and ensured the safety and well-being of children aged 5-12.",
-          "Certified in CPR and First Aid.",
-          "Planned, organized, and led age-appropriate recreational activities."
+          "Supervised and ensured the safety of children aged 5-12 at Livonia Parks and Recreation camp.",
+          "Planned and led engaging age-appropriate activities to enhance children's camp experience.",
+          "Learned CPR and First Aid to maintain a safe environment for all campers."
         ],
         "tags": ["Leadership", "Communication", "CPR Certified"],
         "link": "https://livonia.gov/1960/Parks-Recreation",
@@ -127,7 +143,7 @@
         "description": [
           "Developed internal management software for scheduling, contacts, messaging, and basic AI functionality.",
           "Managed production staff and coordinated weekly assignments.",
-          "Designed and hosted the weekly 'Indie Spotlight' specialty show every week, including music and on-air breaks.",
+          "Designed and hosted the weekly 'Indie Spotlight' specialty show, including music and on-air breaks.",
           "Upgraded station infrastructure by installing new ENCO servers and broadcast boards."
         ],
         "tags": ["Audio Engineering", "Management", "Software Dev"],

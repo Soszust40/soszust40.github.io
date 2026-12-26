@@ -9,13 +9,13 @@
     "image": "img/Projects/PennyPup/pennyPup.png",
     "gallery": [
       "img/Projects/PennyPup/Slice 2.png",
+      "img/Projects/PennyPup/Slice 9.png",
       "img/Projects/PennyPup/Slice 3.png",
       "img/Projects/PennyPup/Slice 4.png",
       "img/Projects/PennyPup/Slice 5.png",
       "img/Projects/PennyPup/Slice 6.png",
       "img/Projects/PennyPup/Slice 7.png",
-      "img/Projects/PennyPup/Slice 8.png",
-      "img/Projects/PennyPup/Slice 9.png"
+      "img/Projects/PennyPup/Slice 8.png"
     ],
     "buttonText": "App Store",
     "liveLink": "https://apps.apple.com/us/app/pennypup/id6759981017",
@@ -36,7 +36,7 @@
     "detailedDescription": "FEAST is a cross-platform mobile application powered by AI, designed to tackle the growing problem of household food waste. The core experience revolves around intelligent pantry management: users can scan their existing ingredients, and the app leverages artificial intelligence to generate highly optimized recipes. By matching user preferences with on-hand ingredients, FEAST ensures perfectly portioned meals while dramatically reducing grocery waste.",
     "whyBuilt": "FEAST originated as a Michigan State University (MSU) startup with a clear, impactful mission: to eliminate food waste through the power of artificial intelligence. We recognized that many people struggle to keep track of what's in their pantry and end up throwing away expired food. We built FEAST to provide a smart, seamless solution that saves users money, simplifies meal planning, and promotes environmentally sustainable eating habits.",
     "whatILearned": "As my first full-scale mobile application, FEAST was a massive technical milestone. Stepping into the role of Tech Lead, I gained deep, hands-on experience building a cross-platform frontend with Flutter and integrating it seamlessly with a Python backend and Firebase. Beyond the codebase, I learned the end-to-end lifecycle of mobile development, successfully navigating the deployment processes and managing the storefronts for both the Apple App Store and Google Play Store.",
-    "image": "img/Projects/FEAST/FEASTAppProject.png",
+    "image": "img/Projects/FEAST/FEASTAppProject.jpeg",
     "gallery": [
       "img/Projects/FEAST/Home.png",
       "img/Projects/FEAST/Pantry.png",
@@ -235,7 +235,7 @@
   },
   {
     "title": "School Projects",
-    "dates": "May 2021 - Current",
+    "dates": "May 2021 - Dec 2026",
     "role": "Computer Science Bacholor",
     "company": "Michigan State University",
     "description": "A collection of various games and software created during my academic studies.",
