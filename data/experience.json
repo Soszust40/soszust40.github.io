@@ -17,7 +17,7 @@
         ],
         "tags": ["Help Desk", "Customer Service", "Point of Sale", "IT Sales", "Device Repair", "Cash Handling"],
         "link": "https://techstore.msu.edu/",
-        "side": "right"
+        "side": "left"
       },
       {
         "title": "Full-Stack Developer",
@@ -33,7 +33,7 @@
         ],
         "tags": ["React", "Python", "Flask", "LLMs", "AI Evaluation", "REST APIs", "Agile", "Trello"],
         "link": "https://www.auto-owners.com/",
-        "side": "left"
+        "side": "right"
       },
       {
         "title": "Technical Instructor",
