@@ -92,7 +92,7 @@
     "detailedDescription": "AO Harmony is an internal web app built for Auto-Owners Insurance agents and staff to speed up tasks like policy summaries, coverage comparisons, and claims work. Rather than switching between different AI tools, users submit one prompt and the platform routes it to multiple locally hosted models via Ollama, Flask, and Redis. An LLM judge and custom scoring rules pick the strongest response—or show answers side by side—while logging usage stats in MongoDB.",
     "whyBuilt": "Built for my Michigan State CS capstone with Auto-Owners Insurance, AO Harmony tackles a common problem with AI tools: no single model is great at everything. Employees needed one compliant place to get the best of multiple models without copying and pasting prompts around, and admins needed clear visibility into how those models were performing.",
     "whatILearned": "I got hands-on experience running a containerized full-stack setup with Docker, React, Flask, MongoDB, and Redis. Along the way, I learned how to queue concurrent AI workloads, add secure JWT authentication, and work around real-world LLM limits like memory constraints and context windows. Collaborating directly with an enterprise client also sharpened how I gather requirements and write handoff documentation.",
-    "image": "img/Projects/AO Harmony/chat.png",
+    "image": "img/Projects/AO Harmony/Chat.png",
     "gallery": [
       "img/Projects/AO Harmony/Chat.png",
       "img/Projects/AO Harmony/Compare.png",
